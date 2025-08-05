@@ -1,0 +1,4 @@
+requests>=2.25.1
+openpyxl>=3.0.9
+lxml>=4.6.3
+flask>=2.0.0
